@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Dina ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            animation: float 3s ease-in-out infinite;
+            opacity: 0.3;
+            font-size: 2rem;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-20px) translateX(10px); }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            max-width: 600px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 192, 203, 0.5);
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hearts-top {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        h1 {
+            color: #764ba2;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .names {
+            color: #667eea;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .date {
+            color: #ff69b4;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .content {
+            color: #333;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin: 30px 0;
+            text-align: justify;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+
+        .hearts-decoration {
+            font-size: 1.5rem;
+            margin: 20px 0;
+            letter-spacing: 10px;
+        }
+
+        .music-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(118, 75, 162, 0.2);
+        }
+
+        .music-label {
+            color: #667eea;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+
+        .footer-hearts {
+            font-size: 2rem;
+            margin-top: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Floating hearts background */
+        .bg-hearts {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart-float {
+            position: absolute;
+            color: rgba(255, 105, 180, 0.3);
+            font-size: 1.5rem;
+            animation: heartFloat 8s infinite;
+        }
+
+        @keyframes heartFloat {
+            0% {
+                transform: translateY(100vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) translateX(100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px;
+                margin: 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .content {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-hearts" id="heartContainer"></div>
+
+    <div class="container">
+        <div class="hearts-top">❤️ 💕 ❤️</div>
+
+        <h1>For Dina</h1>
+
+        <div class="names">From Hussein</div>
+
+        <div class="date">📅 June 15, 2026</div>
+
+        <div class="hearts-decoration">❤️ 💕 ❤️</div>
+
+        <div class="content">
+            <p>Dear Dina,</p>
+
+            <p>Words can hardly express what I feel when I think of you. You are the light that brightens my darkest days and the reason my heart beats with such joy. Every moment spent with you is a precious memory that I treasure forever.</p>
+
+            <p>Your smile, your laughter, your presence - everything about you makes me believe in love. You are not just my love; you are my best friend, my inspiration, and my greatest blessing.</p>
+
+            <p>I promise to stand by you, to support your dreams, and to love you with all my heart. You deserve the world, and I will spend my lifetime trying to give it to you.</p>
+
+            <p>Thank you for being my reason to smile, for being my safe place, and for choosing to share your life with me.</p>
+
+            <p>Forever yours,<br><strong>Hussein</strong></p>
+        </div>
+
+        <div class="hearts-decoration">❤️ 💕 ❤️</div>
+
+        <div class="music-section">
+            <div class="music-label">🎵 Lana Del Rey</div>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p style="color: #999; font-size: 0.85rem; margin-top: 10px;">Playing ambient music for you 🎶</p>
+        </div>
+
+        <div class="footer-hearts">❤️ 💕 ❤️</div>
+    </div>
+
+    <script>
+        // Create floating hearts in background
+        function createFloatingHearts() {
+            const container = document.getElementById('heartContainer');
+            const hearts = ['❤️', '💕', '💖', '💗'];
+
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart-float';
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 5 + 's';
+                heart.style.animationDuration = (Math.random() * 3 + 8) + 's';
+                container.appendChild(heart);
+            }
+        }
+
+        createFloatingHearts();
+
+        // Console message
+        console.log('%c❤️ This page was created with love by Hussein for Dina ❤️', 
+                    'color: #ff69b4; font-size: 16px; font-weight: bold;');
+    </script>
+</body>
+</html>
